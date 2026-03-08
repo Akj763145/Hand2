@@ -1,0 +1,5 @@
+{
+  "name": "Touchless Media Player",
+  "description": "Control media playback using hand gestures via webcam.",
+  "requestFramePermissions": ["camera"]
+}
